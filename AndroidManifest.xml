@@ -15,7 +15,7 @@
     See the License for the specific language governing permissions and
     limitations under the License.
 -->
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+<manifest xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.android.messaging"
     android:installLocation="internalOnly">
 
@@ -82,11 +82,11 @@
         android:name="com.android.messaging.BugleApplication"
         android:allowBackup="false"
         android:appCategory="social"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/hiru_ic_launcher"
         android:label="@string/app_name"
         android:requestLegacyExternalStorage="true"
         android:supportsRtl="true"
-        android:theme="@style/BugleTheme">
+        android:theme="@style/BugleTheme" tools:replace="android:icon">
 
         <!-- Displays a list of conversations -->
         <activity
